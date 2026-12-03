@@ -4,14 +4,14 @@
     "The published bucket manifest always points to the latest stable release; autoupdate describes how the next concrete manifest revision is generated.",
     "Scoop runs uninstall hooks during updates too; old_version is present in that path and prevents removal of the user's autostart preference."
   ],
-  "version": "0.1.7",
+  "version": "0.2.0",
   "description": "Rule-based clipboard transformer with a tray app and command-line interface",
   "license": "MPL-2.0",
   "homepage": "https://github.com/jag-k/clipboard-transformer",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jag-k/clipboard-transformer/releases/download/v0.1.7/clipboard-transformer-0.1.7-x86_64-windows-portable.zip",
-      "hash": "91ea95010bcc6c969e760552830d993f029d6224133fef901a46cfb29b6db3a3"
+      "url": "https://github.com/jag-k/clipboard-transformer/releases/download/v0.2.0/clipboard-transformer-0.2.0-x86_64-windows-portable.zip",
+      "hash": "b44d0120c989550cf351f4422fa4f33a69c510f01c360ab351a76ac38f48cc0d"
     }
   },
   "bin": "clipboard-transformer.exe",
